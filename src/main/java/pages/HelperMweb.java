@@ -318,7 +318,7 @@ public class HelperMweb extends LoadableComponent<HelperMweb> {
         FileInputStream fInputS = null;
         FileOutputStream foutputS = null;
 
-        manipulateFiles(fInputS, srcFile, foutputS, destFile);
+        manipulatingFiles(fInputS, srcFile, foutputS, destFile);
 
         if(crop && w!=0 && h!=0){
             // Case wanting to crop the image given width and height.
@@ -333,7 +333,7 @@ public class HelperMweb extends LoadableComponent<HelperMweb> {
 
     }
 
-    private static void manipulateFiles(FileInputStream fInputS, File srcFile, FileOutputStream foutputS, File destFile) {
+    private static void manipulatingFiles(FileInputStream fInputS, File srcFile, FileOutputStream foutputS, File destFile) {
         try{
             fInputS = new FileInputStream(srcFile.getAbsolutePath());
             foutputS = new FileOutputStream(destFile);
