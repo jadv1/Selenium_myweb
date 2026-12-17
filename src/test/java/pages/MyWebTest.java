@@ -1,11 +1,8 @@
 package pages;
 
-import org.junit.AfterClass;
-import org.junit.Before;
-import org.junit.Test;
-import org.openqa.selenium.WebDriver;
+import org.junit.*;
 
-import org.testng.annotations.AfterTest;
+import static pages.behavior.Consts.*;
 
 public class MyWebTest {
 
@@ -14,6 +11,8 @@ public class MyWebTest {
     @Before
     public void setup() {
         hc = new HelperMweb();
+        hc.callLInitPage("c", hc.getUrlInit());
+        hc.getBrwDriver().manage().window().maximize();
     }
 
     @AfterClass
@@ -50,12 +49,26 @@ public class MyWebTest {
 //    }
 
     @Test
-    public void test_Case_AgregationTitles(){
-        hc.callLInitPage("c", hc.getUrlInit());
-        hc.getChrdriver().manage().window().maximize();
-
+    public void TestC_AgregationTitles(){
         DatabasePage db = hc.callDatabasePage(hc.getBrwDriver());
-        db.agreggationTitles();
+        Assert.assertEquals(db.agreggationTitles(), db_agr_ttl);
+
+        db.closeWindow();
+    }
+    @Test
+    public void TestC_AgregationParagraphs(){
+        DatabasePage db = hc.callDatabasePage(hc.getBrwDriver());
+        String[] paragrphs = {P_Groupby_1, P_Groupby_2, P_Having_1, P_Having_2};
+        db.verifyAgregationParagraphs(paragrphs);
+
+        db.closeWindow();
+    }
+    @Test
+    public void TestC_DataManipuationParagraphs(){
+        DatabasePage db = hc.callDatabasePage(hc.getBrwDriver());
+        String[] paragrphs = {p_dm_1, p_dm_2, p_dm_3, p_dm_4, p_dm_5, p_dm_6, p_dm_7, p_dm_8, p_dm_9, p_dm_10, p_dm_11};
+        db.verifyDataManiParagraphs(paragrphs);
+
         db.closeWindow();
     }
 }

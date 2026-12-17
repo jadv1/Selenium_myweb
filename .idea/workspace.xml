@@ -4,21 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d43065c0-94c3-4969-b557-73d433cc2137" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/cs/jadv/App.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pages/DatabasePage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pages/HelperMweb.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pages/LoginPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pages/behavior/Consts.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/cs/jadv/AppTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/pages/MyWebTest.java" afterDir="false" />
+    <list default="true" id="d43065c0-94c3-4969-b557-73d433cc2137" name="Changes" comment="Renaming method">
+      <change afterPath="$PROJECT_DIR$/src/main/java/pages/behavior/ScrollingBehavior.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pages/behavior/ScrollingCommonBehavior.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pages/DatabasePage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pages/DatabasePage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pages/behavior/Consts.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pages/behavior/Consts.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/pages/MyWebTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/MyWebTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +21,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -39,7 +33,6 @@
     <option name="generalSettings">
       <MavenGeneralSettings>
         <option name="localRepository" value="M:\.m2\repository" />
-        <option name="userSettingsFile" value="M:\.m2\settings.xml" />
       </MavenGeneralSettings>
     </option>
   </component>
@@ -55,20 +48,25 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.MyWebTest.TestC_DataManipuationParagraphs.executor": "Run",
+    "JUnit.MyWebTest.TestC_Paragraphs_Aggregation.executor": "Run",
     "JUnit.MyWebTest.runTest.executor": "Run",
     "JUnit.MyWebTest.test_Case_AgregationTitles.executor": "Run",
+    "JUnit.MyWebTest.test_TC_AgregationParagraph.executor": "Run",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.myweb [package].executor": "Run",
+    "Maven.myweb [test].executor": "Run",
     "OverrideImplement.generate.javadoc": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "com.google.cloudcode.ide_session_index": "20261204_0000",
+    "com.google.cloudcode.ide_session_index": "20261217_0002",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "M:/.m2/repository/org/seleniumhq/selenium/selenium-api/4.53.0/selenium-api-4.53.0.jar",
     "project.structure.last.edited": "SDKs",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.37471265",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+    "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -76,7 +74,45 @@
       <recent name="pages" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.MyWebTest.test_Case_AgregationTitles">
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn test" />
+      <command value="mvn package" />
+    </option>
+  </component>
+  <component name="RunManager" selected="JUnit.MyWebTest.TestC_DataManipuationParagraphs">
+    <configuration name="MyWebTest.TestC_DataManipuationParagraphs" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="myweb" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pages.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="pages" />
+      <option name="MAIN_CLASS_NAME" value="pages.MyWebTest" />
+      <option name="METHOD_NAME" value="TestC_DataManipuationParagraphs" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MyWebTest.TestC_Paragraphs_Aggregation" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="myweb" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pages.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="pages" />
+      <option name="MAIN_CLASS_NAME" value="pages.MyWebTest" />
+      <option name="METHOD_NAME" value="TestC_Paragraphs_Aggregation" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="MyWebTest.runTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="myweb" />
       <extension name="coverage">
@@ -109,9 +145,28 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="MyWebTest.test_TC_AgregationParagraph" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="myweb" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pages.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="pages" />
+      <option name="MAIN_CLASS_NAME" value="pages.MyWebTest" />
+      <option name="METHOD_NAME" value="test_TC_AgregationParagraph" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.MyWebTest.TestC_DataManipuationParagraphs" />
+        <item itemvalue="JUnit.MyWebTest.test_TC_AgregationParagraph" />
         <item itemvalue="JUnit.MyWebTest.test_Case_AgregationTitles" />
+        <item itemvalue="JUnit.MyWebTest.TestC_Paragraphs_Aggregation" />
         <item itemvalue="JUnit.MyWebTest.runTest" />
       </list>
     </recent_temporary>
@@ -125,6 +180,39 @@
       <option name="presentableId" value="Default" />
       <updated>1795118363777</updated>
     </task>
+    <task id="LOCAL-00001" summary="First Commit">
+      <option name="closed" value="true" />
+      <created>1796347956450</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796347956450</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Renaming method">
+      <option name="closed" value="true" />
+      <created>1796348472042</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796348472042</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First Commit" />
+    <MESSAGE value="Renaming method" />
+    <option name="LAST_COMMIT_MESSAGE" value="Renaming method" />
   </component>
 </project>
